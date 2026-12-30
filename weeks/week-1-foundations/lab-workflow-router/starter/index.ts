@@ -22,8 +22,8 @@ import {
 
 /** Which real model backs each tier. Right-sizing, in one object. */
 const MODEL_FOR: Record<"small" | "large", string> = {
-  small: process.env.LLM_MODEL_SMALL ?? "openai/gpt-4o-mini",
-  large: process.env.LLM_MODEL_LARGE ?? "openai/gpt-4o",
+  small: process.env.LLM_MODEL_SMALL ?? "openai/gpt-6-luna",
+  large: process.env.LLM_MODEL_LARGE ?? "openai/gpt-5.4-mini",
 };
 
 const deps: RouterDeps = {

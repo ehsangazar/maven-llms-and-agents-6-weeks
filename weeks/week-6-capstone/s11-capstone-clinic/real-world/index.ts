@@ -11,7 +11,7 @@ import { z } from "zod";
 import { complete, extract } from "../../../../common/llm.ts";
 import { handle, type CopilotDeps } from "./copilot.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 
 const KB = [
   "Refunds for duplicate charges are issued within 5 business days.",

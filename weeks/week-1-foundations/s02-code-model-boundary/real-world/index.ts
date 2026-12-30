@@ -11,7 +11,7 @@
 import { complete, extract } from "../../../../common/llm.ts";
 import { runIntakeWorkflow, Severity, type IntakeDeps } from "./intake.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 
 const deps: IntakeDeps = {
   summarize: (report) =>

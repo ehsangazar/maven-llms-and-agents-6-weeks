@@ -9,7 +9,7 @@
 import { complete } from "../../../../common/llm.ts";
 import { assembleContext, type Piece } from "./context.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 
 const question = "Why was I charged twice in July and can I get a refund?";
 

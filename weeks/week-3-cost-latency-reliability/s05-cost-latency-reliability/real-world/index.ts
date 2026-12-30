@@ -24,7 +24,7 @@ import {
   type InvestigatorDeps,
 } from "./investigate.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 const guardedOnly = process.argv.includes("--guarded");
 
 const HypothesisSchema = z.object({

@@ -16,7 +16,7 @@ import { extract } from "../../../../common/llm.ts";
 import { renderHistory, type Policy } from "../loop/agent.ts";
 import { createSupportDeps, createSupportRegistry, describeTools, handleTicket } from "./support.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 
 const deps = createSupportDeps();
 const catalogue = describeTools(createSupportRegistry(deps));

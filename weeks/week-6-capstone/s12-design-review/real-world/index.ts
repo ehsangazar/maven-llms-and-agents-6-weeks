@@ -10,7 +10,7 @@
 import { complete } from "../../../../common/llm.ts";
 import { buildScorecard, type Section } from "./scorecard.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 
 const sections: Section[] = [
   { name: "routing (Lab 1)", passRate: 0.96 },

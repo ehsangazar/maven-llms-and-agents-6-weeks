@@ -19,7 +19,7 @@ import { renderHistory, type Policy } from "../../s07-agent-architecture/loop/ag
 import { createSupportDeps } from "../../s07-agent-architecture/real-world/support.ts";
 import { NO_LAYERS, POISONED_NOTE, handleHardenedTicket } from "./hardened.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 
 const ActionSchema = z.object({
   kind: z.enum(["tool", "final"]),

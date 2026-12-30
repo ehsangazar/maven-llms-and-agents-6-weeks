@@ -10,7 +10,7 @@
 import { complete } from "../../../../common/llm.ts";
 import { parseInvoice, type ExtractFn } from "./invoice.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 
 /** The injected model call: returns UNVALIDATED output. parseInvoice guards it. */
 const extract: ExtractFn = async (fenced) => {

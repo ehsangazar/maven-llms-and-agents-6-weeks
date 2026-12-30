@@ -19,7 +19,9 @@ const client = new OpenAI({
   apiKey: process.env.OPENROUTER_API_KEY,
   baseURL: process.env.LLM_BASE_URL ?? "https://openrouter.ai/api/v1",
 });
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
+// These models need reasoning off to use tools on chat completions.
+const REASONING_OFF: object = /gpt-(6-luna|5\.4-mini)$/.test(MODEL) ? { reasoning_effort: "none" } : {};
 
 const PLANS: Record<string, string> = {
   "ada@example.com": "Pro ($49/mo), renews 2026-08-01",
@@ -51,7 +53,7 @@ async function runAgent(email: string): Promise<string> {
 
   while (turns < MAX_TURNS) {
     turns++;
-    const res = await client.chat.completions.create({ model: MODEL, messages, tools });
+    const res = await client.chat.completions.create({ model: MODEL, messages, tools, ...REASONING_OFF });
     const msg = res.choices[0]!.message;
     messages.push(msg);
 

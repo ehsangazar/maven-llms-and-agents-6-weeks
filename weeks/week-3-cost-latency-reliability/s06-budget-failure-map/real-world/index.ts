@@ -19,7 +19,7 @@ import { ALERT, DEPLOYS, searchLogs } from "./incident.ts";
 import { checkGrounding, handOver, tally, type Context, type Hypothesis } from "./grounding.ts";
 import { withFallback, type Step } from "./resilient.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 
 const HypothesisSchema = z.object({
   cause: z.string(),

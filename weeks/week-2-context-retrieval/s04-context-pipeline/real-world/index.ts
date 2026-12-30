@@ -10,7 +10,7 @@
 import { complete } from "../../../../common/llm.ts";
 import { prepareContext, type Doc } from "./pipeline.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 
 const question = "How long do refunds take?";
 
